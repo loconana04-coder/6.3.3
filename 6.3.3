@@ -1,0 +1,37 @@
+// Step 1
+const randomDecimal = Math.random();
+const range = 33 - 3 + 1; //31
+const randomInRange = randomDecimal * range 
+const randomInt = Math.floor(randomInRange);
+const shiftValue = randomInt +3; 
+
+// Step 2
+const range = 33 - 3 + 1;
+
+/* Question 1
+    Answer: It was to make sure that the endpoints of the range are included,
+    so that there are a total of 31 numbers possible.
+*/
+
+// Step 3
+const randomInRange = randomDecimal * range;
+
+/* Question 2
+    Answer: Multiplying the randomDecimal by the range makes the decimal fall
+    into the range from 0 to range. 
+*/
+
+// Step 4
+const randomInt = Math.floor(randomInRange);
+
+/* Question 3
+    Answer: We use Math.floor() to make sure that it is always rounded down to
+    the nearest whole number. 
+*/
+
+//Step 5
+const shiftValue = randomInt + 3;
+
+/* Question 4
+    Answer: randomInt is a number between 0 and range - 1. Adding 3 to it makes sure
+    that the numbers are between 3 and 33.
